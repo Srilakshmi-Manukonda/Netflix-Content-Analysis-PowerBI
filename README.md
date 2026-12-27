@@ -32,8 +32,6 @@ Key Insights
 Project Screenshot
 <img width="4096" height="2792" alt="Dashboard_Screenshot" src="https://github.com/user-attachments/assets/3d161a9a-21af-48c5-8908-63a1078e609c" />
 
-Add your dashboard screenshot here.
-
 Learning Outcome
 
 Through this project, I learned data visualization, dashboard creation, data analysis, and the use of interactive filters in Power BI.
